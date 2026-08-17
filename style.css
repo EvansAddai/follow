@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #e9cab9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.card{
+    position: absolute;
+    top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    height: 80vh;
+    margin: 2rem;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+img {
+    width: 15rem;
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 2rem;
+    margin-left: 0;
+
+}
+
+.socials > ul {
+    gap: 0.1rem;
+}
+
+i{
+    font-size: 1.3rem;
+    margin: 0 1rem;
+    cursor: pointer;
+    
+}
+
+.socials > ul > li{
+    display: inline-block;
+    color: #000;
+    text-decoration: none;
+    gap: 0.1rem;
+    
+}
+
+#twitter {
+    color: #000000;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    padding: 0.3rem;
+}
+
+#twitter:hover {
+    background-color: #000;
+    color: #1877F2;
+    border: 1px solid #1DA1F2;
+    border-radius: 50%;
+    padding: 0.3rem;
+}
+#facebook {
+    color: #1877F2;
+     border: 1px solid #1877F2;
+    border-radius: 50%;
+    padding: 0.4rem;
+}
+
+#facebook:hover {
+    background-color: #000;
+    color: #1877F2;
+    border: 1px solid #1DA1F2;
+    border-radius: 50%;
+    padding: 0.4rem;
+}
+
+
+#instagram {
+    color: #E1306C;
+     border: 1px solid #E1306C;
+    border-radius: 50%;
+    padding: 0.3rem;
+}
+#instagram:hover {
+    background-color: #000;
+    border-radius: 50%;
+    padding: 0.3rem;
+}
+
+#linkedin {
+    color: #0077B5;
+     border: 1px solid #0077B5;
+    border-radius: 50%;
+    padding: 0.3rem;
+}
+#linkedin:hover {
+    background-color: #000;
+    color: #1877F2;
+    border: 1px solid #1DA1F2;
+    border-radius: 50%;
+    padding: 0.3rem;
+}
+
+h4{
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1DA1F2;
+    margin-bottom: 0.5rem;
+}   
+h2{
+    background: linear-gradient(to right, #24f21d, #f2bf18, #E1306C, #0077B5);
+    background-clip: text;
+    color: transparent;
+}
+
+.ab-p{
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.5; 
+    margin-bottom:0.5rem;  
+}
+
+.progress{
+    position: absolute;
+    top: 7%;
+    left: 60%;
+
+}
+progress {  
+  width: 14rem;    
+  height: 35px;  
+}
+
+.icon{
+    position: absolute;
+    top: -20px;
+    left: 80%;
+    color: rgb(197, 35, 35);
+
+}
+#num{
+    position: absolute;
+    top: -20px;
+    left: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.follow{
+    position: absolute;
+    top: 50%;
+    left: 68%;
+}
+
+button{
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: #fff;
+    background:  #0077B5;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 9rem;
+}
+button:hover{
+    background: #E1306C;
+}
+button:active{
+    transform: scale(0.96);
+}
+.follow-p{
+    font-size: 1rem;
+    font-weight: 400;
+    color: #333;
+    margin-top: 0.5rem;
+    gap: 5rem;
+}
+.fl{
+    position: absolute;
+    top: 10%;
+    left: 50%;
+}
+
+#followers{
+    font-size: 1rem;
+    font-weight: 600;
+}
+ @media screen and (max-width: 768px) {
+    .card{
+        position: absolute;
+        top: -28px;
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 90%;
+        height: auto;
+        padding: 1rem;
+        gap: 1rem;
+        height: 44rem;
+    }
+    .progress{
+        position: relative;
+        top: -30px;
+        left: 0;
+        width: 100%;
+    }
+    .follow{
+        position: relative;
+        left: 0;
+        top: -30px;
+    }
+    .icon{
+        position: relative;
+        top: 0;
+        left: 190px;
+    }
+
+    .fl{
+        position: relative;
+        top: 0;
+        left: 30px;
+    }
+
+    #num{
+        position: relative;
+        top: 28px; 
+        left: 0;
+    }
+ }
