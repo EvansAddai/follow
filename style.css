@@ -240,3 +240,17 @@ button:active{
         left: 0;
     }
  }
+.credit{
+    position: absolute;
+    top: calc(100% + 1rem);
+    left: 0;
+    width: 100%;
+    padding-bottom: 1rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #333;
+}
+.credit a{
+    color: inherit;
+    font-weight: 600;
+}
